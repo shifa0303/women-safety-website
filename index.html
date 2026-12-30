@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SHE SAFE provides women safety information, emergency contacts and helpful safety resources.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🛡️ SHE SAFE</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="emergency.html">Emergency Help</a>
+        <a href="safety.html">Safety Tips</a>
+        <a href="#contact">Contact</a>
+        <a href="#trusted">Trusted Contacts</a>
+        <a href="#faq">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Your Safety, Our Priority</h1>
+    <p>Empowering Women. Building a Safer Community.</p>
+<button class="btn" onclick="showEmergency()">
+    EMERGENCY SOS
+</button>
+</section>
+<section id="dashboard">
+    <h2>Welcome to SHE SAFE</h2>
+    <p>Your personal safety information centre.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🚨 Emergency Help</h3>
+            <p>Find important emergency numbers.</p>
+            <a href="emergency.html">Explore</a>
+        </div>
+
+        <div class="card">
+            <h3>🛡️ Safety Tips</h3>
+            <p>Learn simple ways to stay safe.</p>
+            <a href="safety.html">Explore</a>
+        </div>
+
+        <div class="card">
+            <h3>📍 Location Sharing</h3>
+            <p>Access your location-sharing feature.</p>
+            <a href="#location">Explore</a>
+        </div>
+
+        <div class="card">
+            <h3>👥 Trusted Contacts</h3>
+            <p>View trusted emergency contacts.</p>
+            <a href="#trusted">Explore</a>
+        </div>
+
+    </div>
+</section>
+<section id="location">
+    <h2>📍 Share Your Location</h2>
+    <p>Find your current location with your permission.</p>
+
+    <button class="btn" onclick="getLocation()">
+        Get My Location
+    </button>
+
+    <p id="locationResult">
+        Your location will appear here.
+    </p>
+
+    <a id="mapLink" href="#" target="_blank" style="display:none;">
+        Open in Google Maps
+    </a>
+</section>
+
+<section id="about">
+    <h2>About SHE SAFE</h2>
+    <p>Our community project promotes women's safety through emergency information, awareness and support.</p>
+</section>
+
+<section id="help">
+    <h2>Emergency Helpline Numbers</h2>
+    <div class="cards">
+        <div class="card"><h3>112</h3>National Emergency</div>
+        <div class="card"><h3>181</h3>Women Helpline</div>
+        <div class="card"><h3>1098</h3>Child Helpline</div>
+    </div>
+</section>
+<section id="trusted">
+    <h2>Trusted Emergency Contacts</h2>
+    <p>Keep important people easily accessible.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Family</h3>
+            <p>Contact your family in an emergency.</p>
+        </div>
+
+        <div class="card">
+            <h3>Friends</h3>
+            <p>Stay connected with trusted friends.</p>
+        </div>
+
+        <div class="card">
+            <h3>Police</h3>
+            <p>National Emergency Number: 112</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="tips">
+    <h2>Safety Tips</h2>
+    <div class="cards">
+        <div class="card">Save emergency contacts.</div>
+        <div class="card">Inform trusted people about your travel.</div>
+        <div class="card">Stay aware of your surroundings.</div>
+    </div>
+</section>
+<section id="report">
+    <h2>Report a Safety Concern</h2>
+    <p>Share your concern with our community support team.</p>
+
+    <form id="reportForm">
+        <input type="text" id="name"
+            placeholder="Your Name (Optional)">
+
+        <select id="issue" required>
+            <option value="">Select Concern</option>
+            <option>Harassment</option>
+            <option>Unsafe Public Place</option>
+            <option>Online Safety</option>
+            <option>Other</option>
+        </select>
+
+        <textarea id="message"
+            placeholder="Describe your concern"
+            required></textarea>
+
+        <button type="submit">Submit Report</button>
+        <p id="response"></p>
+    </form>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Working together for a safer community.</p>
+</section>
+
+<footer>
+    © 2026 SHE SAFE | Women Safety Community Project
+</footer>
+
+<script src="script.js"></script>
+<footer>
+    <h3>SHE SAFE</h3>
+    <p>Your safety matters. Stay alert, stay safe.</p>
+    <p>Emergency Help: 112</p>
+    <p>© 2026 SHE SAFE. All Rights Reserved.</p>
+    <p>
+    Privacy Note: This website is a student project.
+    Do not share personal or confidential information.
+    Submitted demo reports are not stored or sent.
+</p>
+<h3>Contact Us</h3>
+<p>For project-related queries, contact the SHE SAFE team.</p>
+<p>Email: shesafe@example.com</p>
+</footer>
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="top-btn">
+    ↑ Back to Top
+</button>
+<section id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+        <summary>What is SHE SAFE?</summary>
+        <p>SHE SAFE provides women safety information and emergency resources.</p>
+    </details>
+
+    <details>
+        <summary>What should I do in an emergency?</summary>
+        <p>Contact emergency services at 112 in India.</p>
+    </details>
+
+    <details>
+        <summary>Does this website store reports?</summary>
+        <p>No. This student demo does not store or send reports.</p>
+    </details>
+</section>
+<section id="mycontacts">
+    <h2>👥 My Trusted Contacts</h2>
+    <p>Add people you trust for emergency support.</p>
+
+    <input type="text" id="contactName"
+           placeholder="Enter contact name">
+
+    <input type="tel" id="contactNumber"
+           placeholder="Enter phone number">
+
+    <button class="btn" onclick="addContact()">
+        Add Contact
+    </button>
+
+    <div id="contactList"></div>
+</section>
+<section id="sos">
+    <h2>🚨 Emergency SOS</h2>
+    <p>Need urgent help? Access emergency support.</p>
+
+    <button class="btn" onclick="callEmergency()">
+        SOS - Get Emergency Help
+    </button>
+</section>s
+<script src="script.js"></script>
+</body>
+</html>
